@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lakshya | Events</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">LAKSHYA</a>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="events.html" class="active">Events</a></li>
+          <li><a href="register.html">Register</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-header">
+      <h1 class="section-title">Explore Events</h1>
+      <p class="section-subtitle">Filter placeholder events by category below.</p>
+    </section>
+
+    <div class="filter-bar" role="group" aria-label="Event Categories">
+      <button class="filter-btn active" data-category="all">All</button>
+      <button class="filter-btn" data-category="technical">Technical</button>
+      <button class="filter-btn" data-category="cultural">Cultural</button>
+      <button class="filter-btn" data-category="sports">Sports</button>
+    </div>
+
+    <section class="events-grid">
+      <article class="event-card" data-category="technical">
+        <div class="event-icon" aria-hidden="true">💻</div>
+        <span class="event-badge">Technical</span>
+        <h3>Code Sprint</h3>
+        <p>Solve algorithmic challenges under a timed coding round using C, C++, Java, or Python.</p>
+        <a href="register.html" class="card-link">Register &rarr;</a>
+      </article>
+
+      <article class="event-card" data-category="technical">
+        <div class="event-icon" aria-hidden="true">🤖</div>
+        <span class="event-badge">Technical</span>
+        <h3>Robo Track</h3>
+        <p>Build and navigate a line-following or obstacle-avoiding bot across a placeholder arena.</p>
+        <a href="register.html" class="card-link">Register &rarr;</a>
+      </article>
+
+      <article class="event-card" data-category="cultural">
+        <div class="event-icon" aria-hidden="true">🎸</div>
+        <span class="event-badge">Cultural</span>
+        <h3>Battle of Bands</h3>
+        <p>Live college music showcase featuring original compositions and cover performances.</p>
+        <a href="register.html" class="card-link">Register &rarr;</a>
+      </article>
+
+      <article class="event-card" data-category="cultural">
+        <div class="event-icon" aria-hidden="true">💃</div>
+        <span class="event-badge">Cultural</span>
+        <h3>Step Up Dance</h3>
+        <p>Solo and group choreography competition judged on rhythm, energy, and stage presence.</p>
+        <a href="register.html" class="card-link">Register &rarr;</a>
+      </article>
+
+      <article class="event-card" data-category="sports">
+        <div class="event-icon" aria-hidden="true">🏏</div>
+        <span class="event-badge">Sports</span>
+        <h3>Box Cricket</h3>
+        <p>Fast-paced knockout cricket tournament played in compact 6-a-side teams.</p>
+        <a href="register.html" class="card-link">Register &rarr;</a>
+      </article>
+
+      <article class="event-card" data-category="sports">
+        <div class="event-icon" aria-hidden="true">🏸</div>
+        <span class="event-badge">Sports</span>
+        <h3>Badminton Open</h3>
+        <p>Singles and doubles indoor badminton matches open to students from all branches.</p>
+        <a href="register.html" class="card-link">Register &rarr;</a>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Lakshya Demo Website. Placeholder contact details used.</p>
+      <div class="footer-links">
+        <a href="mailto:contact@example.com">contact@example.com</a>
+        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="register.html">Register Now</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/events.js"></script>
+</body>
+</html>

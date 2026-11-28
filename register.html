@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lakshya | Register</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">LAKSHYA</a>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="register.html" class="active">Register</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-header">
+      <h1 class="section-title">Event Registration</h1>
+      <p class="section-subtitle">Fill out the form below to register (no backend required).</p>
+    </section>
+
+    <section class="form-section">
+      <form id="registerForm" class="register-form" novalidate>
+        <div class="form-group">
+          <label for="fullName">Full Name</label>
+          <input type="text" id="fullName" placeholder="Enter your full name" />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="you@example.com" />
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone Number (10 digits)</label>
+          <input type="tel" id="phone" placeholder="9876543210" maxlength="10" />
+        </div>
+
+        <div class="form-group">
+          <label for="college">College Name</label>
+          <input type="text" id="college" placeholder="Enter your college name" />
+        </div>
+
+        <div class="form-group">
+          <label for="eventSelect">Select Event</label>
+          <select id="eventSelect">
+            <option value="">-- Choose an event --</option>
+            <option value="Code Sprint">Code Sprint (Technical)</option>
+            <option value="Robo Track">Robo Track (Technical)</option>
+            <option value="Battle of Bands">Battle of Bands (Cultural)</option>
+            <option value="Step Up Dance">Step Up Dance (Cultural)</option>
+            <option value="Box Cricket">Box Cricket (Sports)</option>
+            <option value="Badminton Open">Badminton Open (Sports)</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn-primary submit-btn">Submit Registration</button>
+        <div id="formMessage" class="form-message" role="alert"></div>
+      </form>
+      <div id="savedSection" class="saved-registrations hidden">
+        <div class="saved-header">
+          <h2>Saved Registrations</h2>
+          <button type="button" id="clearRegistrations" class="clear-btn">Clear All</button>
+        </div>
+        <ul id="registrationList" class="registration-list"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Lakshya Demo Website. Placeholder contact details used.</p>
+      <div class="footer-links">
+        <a href="mailto:contact@example.com">contact@example.com</a>
+        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="events.html">View Events</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/register.js"></script>
+</body>
+</html>
